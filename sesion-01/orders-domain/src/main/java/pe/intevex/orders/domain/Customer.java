@@ -7,7 +7,6 @@ public class Customer {
     private final String email;
     private final CustomerType type;
 
-
     public Customer(String id, String fullName, String email, CustomerType type) {
         this.id = id;
         this.fullName = fullName;

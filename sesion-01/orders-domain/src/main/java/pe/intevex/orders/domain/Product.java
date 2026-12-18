@@ -8,7 +8,6 @@ public class Product {
     private final BigDecimal price;
     private int stock;
 
-
     public Product(String sku, String name, BigDecimal price, int stock) {
         this.sku = sku;
         this.name = name;
@@ -39,6 +38,5 @@ public class Product {
     @Override
     public String toString() {
         return "%s | %s | S/ %s | stock %s".formatted(sku, name, price, stock);
-
     }
 }
